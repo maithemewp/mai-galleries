@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.3.1 (12/7/26)
+* Changed: Updated the plugin updater to version 6.0.
+
 ## 1.3.0 (10/23/26)
 * Added: Masonry image orientation, with Mai Engine 2.41.0 or later. Images keep their own shape and stack into columns, using the Large image size.
 * Changed: Declare Requires PHP 8.1, the same as Mai Engine.
