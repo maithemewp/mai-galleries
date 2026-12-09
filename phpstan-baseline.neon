@@ -1,0 +1,133 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Function get_field not found\.$#'
+			identifier: function.notFound
+			count: 18
+			path: blocks/mai-gallery/block.php
+
+		-
+			message: '#^Function mai_add_classes not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: blocks/mai-gallery/block.php
+
+		-
+			message: '#^Function mai_get_image_orientation_choices not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: blocks/mai-gallery/block.php
+
+		-
+			message: '#^Function mai_get_image_size_choices not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: blocks/mai-gallery/block.php
+
+		-
+			message: '#^Constant MAI_GALLERIES_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 2
+			path: classes/class-gallery.php
+
+		-
+			message: '#^Constant MAI_GALLERIES_PLUGIN_URL not found\.$#'
+			identifier: constant.notFound
+			count: 2
+			path: classes/class-gallery.php
+
+		-
+			message: '#^Constant MAI_GALLERIES_VERSION not found\.$#'
+			identifier: constant.notFound
+			count: 2
+			path: classes/class-gallery.php
+
+		-
+			message: '#^Function genesis_markup not found\.$#'
+			identifier: function.notFound
+			count: 3
+			path: classes/class-gallery.php
+
+		-
+			message: '#^Function mai_add_classes not found\.$#'
+			identifier: function.notFound
+			count: 4
+			path: classes/class-gallery.php
+
+		-
+			message: '#^Function mai_get_columns_atts not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-gallery.php
+
+		-
+			message: '#^Function mai_get_columns_sanitized not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-gallery.php
+
+		-
+			message: '#^Function mai_get_image_width not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-gallery.php
+
+		-
+			message: '#^Function mai_has_image_orientiation not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-gallery.php
+
+		-
+			message: '#^Function mai_sanitize_bool not found\.$#'
+			identifier: function.notFound
+			count: 4
+			path: classes/class-gallery.php
+
+		-
+			message: '#^Constant MAI_GALLERIES_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Constant MAI_GALLERIES_PLUGIN_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Constant MAI_GALLERIES_VERSION not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Constant MAI_GALLERIES_CLASSES_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-galleries.php
+
+		-
+			message: '#^Constant MAI_GALLERIES_INCLUDES_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-galleries.php
+
+		-
+			message: '#^Constant MAI_GALLERIES_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-galleries.php
+
+		-
+			message: '#^Left side of && is always true\.$#'
+			identifier: booleanAnd.leftAlwaysTrue
+			count: 1
+			path: mai-galleries.php
+
+		-
+			message: '#^Static property Mai_Galleries_Plugin\:\:\$instance \(Mai_Galleries_Plugin\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-galleries.php
