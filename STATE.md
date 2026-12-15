@@ -11,7 +11,6 @@ Updated: 2026-12-08 by Claude (Opus 5.5)
 Nothing. The auto-mode permission check refuses tags and releases, so Mike runs those.
 
 ## Verify
-- `zsh ~/Plugins/.agents/audit.sh mai-galleries` prints only the plugin name.
 - `composer install && composer stan` reports no errors.
 - Front end: a Masonry gallery has `has-columns is-masonry`, computes `display: block` with `column-count` matching the Columns setting, images fill their column, CLS near 0.
 - Editor: same, plus row gap between stacked images.
