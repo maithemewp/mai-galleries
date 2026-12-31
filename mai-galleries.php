@@ -4,7 +4,7 @@
  * Plugin Name:     Mai Galleries
  * Plugin URI:      https://bizbudding.com/mai-design-pack/
  * Description:     Responsive image galleries with optional image links and lightbox.
- * Version:         1.3.2
+ * Version:         1.3.3
  * Requires PHP:    8.1
  * Tested up to:    7.2
  *
@@ -103,7 +103,7 @@ final class Mai_Galleries_Plugin {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_GALLERIES_VERSION' ) ) {
-			define( 'MAI_GALLERIES_VERSION', '1.3.2' );
+			define( 'MAI_GALLERIES_VERSION', '1.3.3' );
 		}
 
 		// Plugin Folder Path.
